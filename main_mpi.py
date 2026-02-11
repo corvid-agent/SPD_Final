@@ -82,7 +82,8 @@ def Main():
 
         # Redefinimos o results_dictionary anteriormente usado como o resultado final da soma.
         results_dictionary = { "Adenina":count_a, "Guanina":count_g, "Citosina":count_c, "Timina":count_t}
-        print("Maior recorrência da base nitrogenada:", max(results_dictionary), results_dictionary.get(max(results_dictionary)))
+        most_common_key = max(results_dictionary, key=results_dictionary.get)
+        print("Maior recorrência da base nitrogenada:", most_common_key, results_dictionary[most_common_key])
 
 if __name__ == "__main__":
     Main()

@@ -30,7 +30,8 @@ def Main():
 
     # Using dictionary to print
     results_dictionary = { "Adenina":count_adenina, "Guanina":count_guanina, "Citosina":count_citosina, "Timina":count_timina}
-    print("Maior recorrência da base nitrogenada:", max(results_dictionary), results_dictionary.get(max(results_dictionary)))
+    most_common_key = max(results_dictionary, key=results_dictionary.get)
+    print("Maior recorrência da base nitrogenada:", most_common_key, results_dictionary[most_common_key])
 
     
 
